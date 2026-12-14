@@ -1,0 +1,24 @@
+Stellar Wallet Pulse -- testnet
+Account : GBGYPUEAKHQVIHHVHEKYGNA76LDNS2DWE2LGUXUTPQVUEQXY57ZD5ZWO
+Score   : 69.5 / 100  (grade C)
+
+Reserve headroom   [########################]  25.0/25
+                   9973.50 XLM balance, 2.0 XLM minimum reserve (2 + 2 subentries) x 0.5, headroom 9971.50 XLM
+Asset diversity    [######------------------]   5.0/20
+                   1 funded trustline(s), 0 empty, 0 liquidity-pool position(s)
+Activity           [####################----]  20.5/25
+                   7 transaction(s) in the last 30 days (of 7 sampled), 2 distinct counterparties in recent payments
+Reliability        [########################]  15.0/15
+                   7/7 recent transactions succeeded (100%)
+Maturity & setup   [######------------------]   4.0/15
+                   account age 0 day(s), home_domain example.org, 1 signer(s), 1 data entr(ies)
+
+Facts
+  XLM balance        : 9973.50 (headroom 9971.50 above reserve)
+  Trustlines         : 1 funded, 0 empty
+  Account age        : 0 day(s); last tx 2026-12-14T14:08:03+00:00
+  Activity           : 7 tx in 30d, 2 recent counterparties
+  Signers/home_domain: 1 / example.org
+
+Recommendations (agent action list)
+  [WARNING] Add a second signer -- Single-signer account holding 9973 XLM; multisig removes the single point of failure.

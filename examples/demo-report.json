@@ -1,0 +1,84 @@
+{
+  "account_id": "GBGYPUEAKHQVIHHVHEKYGNA76LDNS2DWE2LGUXUTPQVUEQXY57ZD5ZWO",
+  "network": "testnet",
+  "generated_at": "2026-12-14T14:08:55.808534+00:00",
+  "score": 69.5,
+  "grade": "C",
+  "components": [
+    {
+      "name": "Reserve headroom",
+      "score": 25,
+      "maximum": 25,
+      "reasons": [
+        "9973.50 XLM balance, 2.0 XLM minimum reserve (2 + 2 subentries) x 0.5, headroom 9971.50 XLM"
+      ]
+    },
+    {
+      "name": "Asset diversity",
+      "score": 5.0,
+      "maximum": 20,
+      "reasons": [
+        "1 funded trustline(s), 0 empty, 0 liquidity-pool position(s)"
+      ]
+    },
+    {
+      "name": "Activity",
+      "score": 20.5,
+      "maximum": 25,
+      "reasons": [
+        "7 transaction(s) in the last 30 days (of 7 sampled), 2 distinct counterparties in recent payments"
+      ]
+    },
+    {
+      "name": "Reliability",
+      "score": 15.0,
+      "maximum": 15,
+      "reasons": [
+        "7/7 recent transactions succeeded (100%)"
+      ]
+    },
+    {
+      "name": "Maturity & setup",
+      "score": 4.0,
+      "maximum": 15,
+      "reasons": [
+        "account age 0 day(s), home_domain example.org, 1 signer(s), 1 data entr(ies)"
+      ]
+    }
+  ],
+  "facts": {
+    "xlm_balance": 9973.49995,
+    "minimum_reserve_xlm": 2.0,
+    "headroom_xlm": 9971.4999,
+    "subentry_count": 2,
+    "trustlines_funded": 1,
+    "trustlines_empty": 0,
+    "assets": [
+      {
+        "asset": "PULSE",
+        "issuer": "GBIDORAE4SLWT3WJJTTOQ7RNP5MPSG54HIBL5T4GOBO4TH7YIBGDSUTA",
+        "balance": "100.0000000"
+      },
+      {
+        "asset": "XLM",
+        "issuer": null,
+        "balance": "9973.4999500"
+      }
+    ],
+    "signers": 1,
+    "home_domain": "example.org",
+    "account_age_days": 0,
+    "last_transaction_at": "2026-12-14T14:08:03+00:00",
+    "transactions_sampled": 7,
+    "transactions_last_30d": 7,
+    "recent_success_rate": 1.0,
+    "distinct_counterparties_recent": 2
+  },
+  "recommendations": [
+    {
+      "severity": "warning",
+      "action": "Add a second signer",
+      "why": "Single-signer account holding 9973 XLM; multisig removes the single point of failure."
+    }
+  ]
+}
